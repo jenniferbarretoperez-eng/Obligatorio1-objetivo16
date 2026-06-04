@@ -1,0 +1,513 @@
+   @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+   
+html{
+    scroll-behavior: smooth;
+    }
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    
+    }
+
+body{
+    font-family: "Montserrat", sans-serif;
+    overflow-x: hidden;
+    }
+
+
+header{
+    padding: 1em 2em;
+    width: 100%;
+    align-content: center;
+    background-color: #00578b;
+    display: flex;
+    justify-content: space-between;
+    }
+  
+    /* INICIO */
+
+#inicio{
+    height: 100vh;
+    background-size: cover;
+    background-position: center bottom 50%;
+    color: #d0e6fd;
+    text-align: center;
+    }
+
+#textos-inicio{
+    background-image:url(img/foto\ 1\ .jpg);
+    background-size: cover;
+    height: 60vh;
+    background-position: center;
+    } 
+
+.logo{
+    width: 4rem;
+    }
+
+.menu-mobile{
+    width: 3.5rem;
+    }
+
+nav a{
+    display: none;
+    }
+
+#inicio h1{
+    font-size: 2.5em;
+    font-family: "Archivo Black", sans-serif;
+    padding: 1em 0 1em 0;   
+    }
+
+#inicio h2{
+    font-weight: 600;   
+    }
+
+
+#texto-desktop{
+    display: none;
+    } 
+
+    /* FORMULARIO */
+
+#formulario{ 
+    background-color: #00578b;
+    border-radius: 1.4em;
+    text-align: center;
+    padding: 1em;
+    width: 70%;
+    color: #d0e6fd;
+    margin: 1em auto;
+    }
+
+#formulario h2{
+    font-size: 1.5em;
+    }
+
+#formulario p{
+    font-size: 0.8em;
+    margin-top:1em ;
+    margin-bottom: 1em;
+    }
+
+.suscripcion{
+    padding: 0.6em;
+    margin-bottom:1em;
+    border-radius: 0.6em;
+    }
+
+#formulario a{
+    padding: 0.5em 1em;
+    border-radius: 1em;
+    border: 1px solid #d0e6fd;
+    color: #d0e6fd;
+    display: inline-block;
+    width:80%;
+    font-weight: 600;
+    }
+
+    /* GRILLA */
+    
+#grilla{
+    display: grid;
+    gap: 1em;
+    padding: 1em;
+    align-items: center;
+    margin-top: 2em;
+    }
+
+#grilla article{
+    position: relative;
+    aspect-ratio: 1/1;
+    border-radius: 1em;
+    overflow-x: hidden;
+    }
+
+#grilla img{
+    width: 100%;
+    display: block;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 1em;
+    }
+
+.info-general{
+    position: absolute;
+    font-size: 1.1em;
+    background-color: #d0e6fd; 
+    padding: 1em;
+    }
+
+.imagen{
+     width: 100%;
+    display: block;
+    }
+
+.pregunta{
+    position: absolute;
+    color: white;
+    background-color: #00578b;
+    font-weight: 300;
+    font-size: 1em;
+    text-align: center;
+    align-content: center;
+    }   
+
+.pregunta a{
+    padding: 0.5em 1em;
+    border-radius: 1em;
+    background-color: #d0e6fd;
+    color: #00578b;
+    display: inline-block;
+    width:80%;
+    font-weight: 600;
+    margin-top: 2em;
+    }
+
+#grilla article{
+     overflow: hidden; 
+     position: relative; 
+     width: 100%; 
+     height: 100%; 
+     object-fit: cover; 
+    }
+
+.dato{
+    display: none;
+    }
+
+/* CARD INSTITUCIONES-SOLIDAS */
+
+#instituciones-solidas h2{
+    text-align: left;
+    padding: 1em;
+    font-size: 2em;
+    color: #00578b;
+    }
+
+#instituciones-solidas h3{
+    text-align: left;
+    padding: 0.5em;
+    font-size: 1.2em;
+    color: black;
+    }
+
+#instituciones-solidas p{
+    text-align: left;
+    padding: 0.5em;
+    font-size: 0.9em;
+    color: black;
+    }
+
+#instituciones-solidas a{
+    display: inline-block;
+    padding: 0.5em 1em;
+    margin-top: 1em;
+    background-color: #00578b;
+    border-radius: 1em;
+    color:#ffffff;
+    font-size: 1em;
+    }
+
+#instituciones-solidas article {
+    padding: 1em;
+    margin: 1em auto;
+    background-color: #d0e6fd;
+    border-radius: 1em;
+    width: 90%;
+    }
+
+#instituciones-solidas img {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+    margin-bottom: 1em;
+    }
+
+#instituciones-solidas article:nth-of-type(4) img, 
+#instituciones-solidas article:nth-of-type(5) img {
+    display: none;
+    }
+
+#instituciones-solidas article h4{
+    display: none;
+    }
+
+    /* FOOTER */
+
+footer {
+    padding: 1em;
+    background-color: #00578b;
+    display: flex;
+    font-weight: 600;
+    align-items: center;
+    color:#ffffff;
+    justify-content: space-between;
+    }
+
+footer img{
+    width: 4rem;
+    }
+
+.redes-sociales{
+    display: flex;
+    gap: 1em;
+    align-items: center;
+    }
+
+
+
+/*TABLET*/
+@media all and (min-width:768px){
+   
+    header{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;   
+    }   
+    
+    /* INICIO */
+
+    .menu-mobile{
+        display: none;
+    }
+    
+    nav{
+        display: flex;
+        gap: 2em; 
+    }
+    
+    nav a{
+    color: #ffffff;
+    display: inline-block;
+    transition: 0.3s;
+    font-weight: 600;
+    }
+    
+    nav a:hover{
+    color: #d0e6fd;
+    }
+
+    #inicio h1{
+    margin: auto;
+    }
+
+    #textos-inicio{
+        font-size: 1.3em;
+        text-align: left;
+        padding: 2em;
+        height: 70vh;
+    }
+        
+    #textos-inicio h2{
+        font-weight: 400;
+    }
+
+    /* FORMULARIO */
+
+    #formulario{
+        width: 80%;
+        margin:auto;
+        margin-top: 2em;
+    }
+
+    #formulario h2{
+        font-size: 2em;
+    }
+
+    #formulario p{
+    font-size: 1em;
+    }
+
+    #formulario a{
+        width: 25%;
+    }
+
+    /* GRILLA */
+
+    .dato{
+    display: block;
+    background-color: #00578b;
+    color: #d0e6fd;
+    padding: 1em;
+    align-items: center;
+    font-size: 1.1em;
+    }
+    
+  #grilla {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        margin-top: 4em;
+    }
+
+    #grilla article:nth-of-type(3) {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+        height: 100%;
+    }
+
+    #grilla article:nth-of-type(4) {
+        display: block;
+        grid-column: span 2 ;
+        aspect-ratio: 2/1;
+        padding: 3em;
+    }
+
+    #grilla article:nth-of-type(5) {
+        height: 100%;
+    }
+
+    /* CARD INSTITUCIONES-SOLIDAS */
+
+    #instituciones-solidas {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: repeat(3, auto);
+    }
+
+    #instituciones-solidas h2 {
+        text-align: left;
+        width: 100%;
+        grid-column: 1 / -1;
+    }
+
+    #instituciones-solidas article {
+        width: 80%;
+    }
+
+    #instituciones-solidas article:nth-of-type(1),
+    #instituciones-solidas article:nth-of-type(2){
+        align-items: end;
+        grid-column: span 1;
+    }
+
+    #instituciones-solidas article:nth-of-type(3),
+    #instituciones-solidas article:nth-of-type(4),
+    #instituciones-solidas article:nth-of-type(5){
+        grid-column: span 1; 
+    }
+
+    #instituciones-solidas article:nth-of-type(3){
+        grid-row: span 2;
+    }
+    
+}
+
+
+
+/*DESKTOP*/
+@media all and (min-width:1200px){
+    
+    /* INICIO */
+
+    #inicio{
+        position: relative;
+    }
+
+      .logo{
+        width: 6rem;
+    }
+    
+    #textos-inicio h1{
+        font-size: 3em;
+        margin: 0.5em 0;
+    }
+
+    #textos-inicio h2{
+        font-size: 1.8em;  
+    }
+
+    #texto-desktop{
+        font-size: 0.8em;
+        display: block;
+        margin-top: 1em;
+        width: 70%;
+    }
+
+    /* FORMULARIO */
+
+    #formulario{
+        width: 23%;
+        position: absolute;
+        right: 2em;
+        bottom: -3em;
+    }
+
+    #formulario h2{
+        font-size: 2.2em;
+    }
+
+    #formulario p{
+        font-size: 1.3em;
+    }
+
+     #formulario a{
+        width: 70%;
+        
+    }
+    #textos-inicio{
+        height: 85vh;
+    }
+
+    /* GRILLA */
+
+    #grilla {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        grid-row: 1fr 1fr;
+        overflow: hidden;
+    }
+
+    #grilla article:nth-of-type(2) {
+        grid-row: 2;
+        height: 100%;
+    }
+   
+    /* CARD INSTITUCIONES-SOLIDAS */
+
+    #instituciones-solidas {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    #instituciones-solidas article h4{
+        display: block;
+        position: absolute;
+        right: 0px;
+        color: white;
+        background-color:#00578b ;
+        font-weight: 300;
+        font-size: 1.3em;
+        z-index: 1;
+        padding: 0.5em;
+        border-radius: 0.5em 0 0.5em 0.5em;
+    }
+
+    #instituciones-solidas h2 {
+        font-size: 2em;
+        text-align: center;
+    }
+
+    #instituciones-solidas article {
+        max-width: 28%;
+        margin: 1em;
+        position: relative;
+    }
+
+    #instituciones-solidas article:nth-of-type(4) img,
+    #instituciones-solidas article:nth-of-type(5) img {
+        display: block;
+    }
+
+     #instituciones-solidas article:nth-of-type(4), 
+     #instituciones-solidas article:nth-of-type(5) {
+        max-width: 30%;
+        max-height: 50%; 
+    }
+    
+}   
